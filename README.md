@@ -9,6 +9,19 @@ you may not notice.
 folder-inspector walks through the folders and lists what's wrong. It's a small, ordinary program, like
 a spell-checker. It uses no AI, never goes online, and never changes your files.
 
+## Use it with routine-check
+
+This is one half of a pair, made to be used together with
+[routine-check](https://github.com/nehtwo/routine-check):
+
+| Tool | What it checks |
+|---|---|
+| **folder-inspector** (this one) | the folders your AI works in are still tidy |
+| **routine-check** | the facts your AI gives you match the pages they came from |
+
+Tidy folders help your AI find the right instructions, but they don't show whether its facts are right. You set up
+and run each one separately. routine-check does use AI models, which you choose.
+
 ## Try it
 
 You need [Python](https://www.python.org/downloads/) 3.9 or newer. There's nothing else to install.
